@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v1.0.031 官方比例临摹：实测 v1.0.030 方案 B 等高拉高
+     （100x88）不美观、与官方 MI logo 不像。按提供的官方图
+     精确量测临摹（效果图 ~/workspace/MI官方比例效果图.png，
+     已确认）：字形 100x59 宽高比 1.69，112 viewport
+     内左右边距 6、上下边距 26.5；笔划统一 13.7；四竖笔间隙
+     16.4/16.4/12.4（M 与 I 间距更小）；M 外圆角 r18.6、内
+     圆角 r4.9 同心；内侧短竖顶 y=52.7。fill 字面色值 #FFFFFF
+     （不用 ?attr/跨包引用），无描边，颜色靠工具栏
+     toolbarIconColor tint 上色，与原图标同机制。官方本为宽扁
+     形，工具栏高度低于右边图标，靠加宽补存在感，不再拉高。
+     Hook 逻辑与 v1.0.029/030 完全一致。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="112"
+    android:viewportHeight="112">
+    <path
+        android:pathData="M6.0,85.5 V26.5 H61.3 A18.6,18.6 0 0 1 79.9,45.1 V85.5 H66.2 V45.1 A4.9,4.9 0 0 0 61.3,40.2 H19.7 V85.5 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M36.1,52.7 H49.8 V85.5 H36.1 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M92.3,26.5 H106.0 V85.5 H92.3 Z"
+        android:fillColor="#FFFFFF" />
+</vector>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_desc">让超级小爱输入法键盘及剪贴板/常用语面板跟随系统莫奈动态色（作用域：超级小爱输入法 com.xiaomi.type + 剪切板与常用语 com.miui.phrase，勾选后重启输入法生效）</string>
+</resources>

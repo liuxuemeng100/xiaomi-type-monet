@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.lsp.xiaoaitype.monet"
+    android:versionCode="1031"
+    android:versionName="1.0.031">
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="超级小爱输入法莫奈取色"
+        android:description="@string/module_desc">
+
+        <provider
+            android:name="io.github.libxposed.service.XposedProvider"
+            android:authorities="com.lsp.xiaoaitype.monet.XposedService"
+            android:exported="true" />
+    </application>
+</manifest>
